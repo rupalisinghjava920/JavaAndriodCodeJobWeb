@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- ✅ SCROLL -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:fillViewport="true">
+
+            <!-- TOP BAR -->
+            <LinearLayout
+                android:id="@+id/topBar"
+                android:layout_marginTop="0dp"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:background="#2E2E2E"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:orientation="horizontal"
+                >
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="info@eduzent.org"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"/>
+
+                <!-- Space -->
+                <View
+                    android:layout_width="10dp"
+                    android:layout_height="wrap_content"/>
+
+                <!-- Phone -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="01206025035"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"/>
+
+                <!-- Spacer -->
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"/>
+
+                <!-- Social Icons -->
+                <ImageView
+                    android:src="@drawable/ic_facebook"
+                    app:tint="#FFFFFF"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_margin="5dp"/>
+
+                <ImageView
+                    android:src="@drawable/ic_instagram"
+                    app:tint="#FFFFFF"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_margin="5dp"/>
+
+                <ImageView
+                    android:src="@drawable/ic_twitter"
+                    app:tint="#FFFFFF"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_margin="5dp"/>
+
+                <ImageView
+                    android:src="@drawable/ic_youtube"
+                    app:tint="#FFFFFF"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_margin="5dp"/>
+
+                <ImageView
+                    android:src="@drawable/ic_linked"
+                    app:tint="#FFFFFF"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_margin="5dp"/>
+
+            </LinearLayout>
+
+            <!-- HEADER -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:gravity="center_vertical"
+                android:padding="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="EDUZENT"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"/>
+
+                <TextView
+                    android:id="@+id/homeBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Home"
+                    android:padding="8dp"/>
+
+                <TextView
+                    android:id="@+id/blogBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Blog"
+                    android:padding="8dp"/>
+                <TextView
+                    android:id="@+id/aboutBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="About"
+                    android:padding="8dp"/>
+                <TextView
+                    android:id="@+id/contactsBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Contact"
+                    android:padding="8dp"/>
+            </LinearLayout>
+
+            <!-- 🔥 BANNER (MAIN PART) -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="200dp">
+
+                <!-- IMAGE -->
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/about_banner"/>
+            </FrameLayout>
+
+            <!-- BREADCRUMB -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home > About"
+                android:padding="10dp"
+                android:textColor="#555"/>
+
+            <!-- CONTENT -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <!-- LEFT IMAGE -->
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="200dp"
+                    android:layout_weight="1"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/about_img"/>
+
+                <!-- RIGHT TEXT -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.5"
+                    android:orientation="vertical"
+                    android:paddingStart="10dp">
+
+                    <!-- TITLE -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Eduzent Infotech Private Limited"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:textColor="#000"/>
+
+                    <!-- DESCRIPTION -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Eduzent Infotech Private Limited is a Private incorporated on 13 October 2014. It provides IT services like web development, programming, database design and network administration."
+                        android:textSize="13sp"
+                        android:textColor="#555"
+                        android:layout_marginTop="6dp"/>
+
+                    <!-- CIN -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Company CIN No: U72300UP2014PTC066516"
+                        android:textSize="14sp"
+                        android:textStyle="normal"
+                        android:layout_marginTop="10dp"/>
+
+                    <!-- BUSINESS -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Business concept: Located in Noida, Eduzent offers software development and consultancy services."
+                        android:textSize="13sp"
+                        android:layout_marginTop="6dp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Card code -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- CARD CONTAINER -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <!-- CARD 1 -->
+                        <FrameLayout
+                            android:layout_width="140dp"
+                            android:layout_height="170dp"
+                            android:layout_margin="10dp"
+                            android:background="@color/brown_border"
+                            android:padding="10dp">
+
+                            <!-- INNER CARD -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:orientation="vertical"
+                                android:gravity="center"
+                                android:background="@drawable/inner_card"
+                                android:elevation="6dp"
+                                android:padding="14dp">
+
+                                <ImageView
+                                    android:layout_width="30dp"
+                                    android:layout_height="30dp"
+                                    android:src="@drawable/ic_experience"
+                                    app:tint="#A05A5A"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="13+"
+                                    android:textSize="26sp"
+                                    android:textStyle="bold"
+                                    android:textColor="#000"
+                                    android:layout_marginTop="10dp"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="YEARS OF EXPERIENCE"
+                                    android:textSize="13sp"
+                                    android:textStyle="bold"
+                                    android:textColor="#A05A5A"
+                                    android:layout_marginTop="5dp"/>
+
+                            </LinearLayout>
+
+                        </FrameLayout>
+
+                        <!-- CARD 2 -->
+                        <FrameLayout
+                            android:layout_width="140dp"
+                            android:layout_height="170dp"
+                            android:layout_margin="10dp"
+                            android:background="@color/blue_border"
+                            android:padding="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:orientation="vertical"
+                                android:gravity="center"
+                                android:background="@drawable/inner_card"
+                                android:elevation="6dp"
+                                android:padding="14dp">
+
+                                <ImageView
+                                    android:layout_width="30dp"
+                                    android:layout_height="30dp"
+                                    android:src="@drawable/ic_rocket"
+                                    app:tint="#3F4A63"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="1000+"
+                                    android:textSize="26sp"
+                                    android:textStyle="bold"
+                                    android:textColor="#000"
+                                    android:layout_marginTop="10dp"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="PROJECT DONE"
+                                    android:textSize="13sp"
+                                    android:textStyle="bold"
+                                    android:textColor="#3F4A63"
+                                    android:layout_marginTop="5dp"/>
+
+                            </LinearLayout>
+
+                        </FrameLayout>
+
+                        <!-- CARD 3 -->
+                        <FrameLayout
+                            android:layout_width="140dp"
+                            android:layout_height="170dp"
+                            android:layout_margin="10dp"
+                            android:background="@color/brown_border"
+                            android:padding="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:orientation="vertical"
+                                android:gravity="center"
+                                android:background="@drawable/inner_card"
+                                android:elevation="6dp"
+                                android:padding="14dp">
+
+                                <ImageView
+                                    android:layout_width="30dp"
+                                    android:layout_height="30dp"
+                                    android:src="@drawable/user"
+                                    app:tint="#3F4A63"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="500+"
+                                    android:textSize="26sp"
+                                    android:textStyle="bold"
+                                    android:textColor="#000"
+                                    android:layout_marginTop="10dp"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Clients"
+                                    android:textSize="13sp"
+                                    android:textStyle="bold"
+                                    android:textColor="#3F4A63"
+                                    android:layout_marginTop="5dp"/>
+
+                            </LinearLayout>
+
+                        </FrameLayout>
+
+                        <!-- CARD 4 -->
+                        <FrameLayout
+                            android:layout_width="140dp"
+                            android:layout_height="170dp"
+                            android:layout_margin="10dp"
+                            android:background="@color/blue_border"
+                            android:padding="10dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:orientation="vertical"
+                                android:gravity="center"
+                                android:background="@drawable/inner_card"
+                                android:elevation="6dp"
+                                android:padding="14dp">
+
+                                <ImageView
+                                    android:layout_width="30dp"
+                                    android:layout_height="30dp"
+                                    android:src="@drawable/file"
+                                    app:tint="#3F4A63"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="50+"
+                                    android:textSize="26sp"
+                                    android:textStyle="bold"
+                                    android:textColor="#000"
+                                    android:layout_marginTop="10dp"/>
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Technology"
+                                    android:textSize="13sp"
+                                    android:textStyle="bold"
+                                    android:textColor="#3F4A63"
+                                    android:layout_marginTop="5dp"/>
+
+                            </LinearLayout>
+
+                        </FrameLayout>
+
+                    </LinearLayout>
+
+
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <!-- LEFT TEXT -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.5"
+                    android:orientation="vertical"
+                    android:paddingEnd="10dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Our Policy &amp; Objectives"
+                        android:textSize="22sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Eduzent Infotech Pvt Ltd is committed to meeting our customer's expectations by supplying products and services that are reliable, meet functional requirements and are delivered on time.To ensure we meet this commitment we use a quality management system that consists of effective and efficient business processes.We are dedicated to the continuous improvement of this quality system through measurement, analysis and action."
+                        android:textSize="14sp"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- RIGHT IMAGE -->
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="150dp"
+                    android:layout_weight="1"
+                    android:src="@drawable/ic_target"
+                    android:scaleType="fitCenter"/>
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <!-- Left IMAGE -->
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="200dp"
+                    android:layout_weight="1"
+                    android:src="@drawable/our_mission"
+                    android:scaleType="fitCenter"/>
+
+
+                <!-- Right TEXT -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.5"
+                    android:orientation="vertical"
+                    android:paddingEnd="10dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Our Mission"
+                        android:textSize="22sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Our mission is simple: make technology an asset for your business, not a problem. Too many times we have seen other IT consulting firms recommend solutions that are not appropriate for the specific client's business or will not take a business' operations into their planning as they routinely bring down an entire business while they perform routine maintenance on a server. That is unacceptable. We won't bring you down in the middle of the day because it is."
+                        android:textSize="14sp"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <!-- LEFT TEXT -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.5"
+                    android:orientation="vertical"
+                    android:paddingEnd="10dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Our Vision"
+                        android:textSize="22sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="At Eduzent Infotech Pvt Ltd,we envision a world transformed by innovation and empowered by technology. Our commitment is to be at the forefront of this digital revolution, shaping a future where possibilities are limitless and solutions are boundless."
+                        android:textSize="14sp"
+                        android:layout_marginTop="8dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="We strive to lead the way in software solutions, setting new standards for excellence in every line of code we write. Our vision is not just about meeting expectations but exceeding them, consistently delivering products that inspire and elevate."
+                        android:textSize="13sp"
+                        android:layout_marginTop="6dp"/>
+                </LinearLayout>
+
+                <!-- RIGHT IMAGE -->
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="200dp"
+                    android:layout_weight="1"
+                    android:src="@drawable/vision"
+                    android:scaleType="fitCenter"/>
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="#FFFFFF">
+
+                <!-- TITLE -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="MEET OUR DIRECTORS"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:textColor="#000"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- ROW -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="3"
+                    android:gravity="center">
+
+                    <!-- CARD 1 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="10dp">
+
+                        <!-- CIRCLE ICON -->
+                        <FrameLayout
+                            android:layout_width="120dp"
+                            android:layout_height="100dp"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
+                            <View
+                                android:layout_width="90dp"
+                                android:layout_height="90dp"
+                                android:background="@drawable/circle_bg"
+                                android:layout_gravity="start|center_vertical"
+                                android:elevation="4dp"/>
+                            <ImageView
+                                android:layout_width="70dp"
+                                android:layout_height="70dp"
+                                android:src="@drawable/hex_user"
+                                android:layout_gravity="end|center_vertical"
+                                android:translationX="-10dp"
+                                android:translationY="-10dp"
+                                android:elevation="8dp"/>
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Renu Agrawal"
+                            android:textStyle="bold"
+                            android:textSize="16sp"
+                            android:layout_marginTop="10dp"
+                            android:textColor="#000"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Managing Director\nDIN - 06963084"
+                            android:textSize="13sp"
+                            android:gravity="center"
+                            android:textColor="#555"/>
+
+                    </LinearLayout>
+
+                    <!-- CARD 2 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="10dp">
+
+                        <FrameLayout
+                            android:layout_width="120dp"
+                            android:layout_height="100dp"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
+                            <View
+                                android:layout_width="90dp"
+                                android:layout_height="90dp"
+                                android:background="@drawable/circle_bg"
+                                android:layout_gravity="start|center_vertical"
+                                android:elevation="4dp"/>
+                            <ImageView
+                                android:layout_width="70dp"
+                                android:layout_height="70dp"
+                                android:src="@drawable/hex_user"
+                                android:layout_gravity="end|center_vertical"
+                                android:translationX="-10dp"
+                                android:translationY="-10dp"
+                                android:elevation="8dp"/>
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Bal Krishan Agrawal"
+                            android:textStyle="bold"
+                            android:textSize="16sp"
+                            android:layout_marginTop="10dp"
+                            android:textColor="#000"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Director\nDIN - 06963083"
+                            android:textSize="13sp"
+                            android:gravity="center"
+                            android:textColor="#555"/>
+
+                    </LinearLayout>
+
+                    <!-- CARD 3 -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="10dp">
+
+                        <FrameLayout
+                            android:layout_width="120dp"
+                            android:layout_height="100dp"
+                            android:clipChildren="false"
+                            android:clipToPadding="false">
+                            <View
+                                android:layout_width="90dp"
+                                android:layout_height="90dp"
+                                android:background="@drawable/circle_bg"
+                                android:layout_gravity="start|center_vertical"
+                                android:elevation="4dp"/>
+                            <ImageView
+                                android:layout_width="70dp"
+                                android:layout_height="70dp"
+                                android:src="@drawable/hex_user"
+                                android:layout_gravity="end|center_vertical"
+                                android:translationX="-10dp"
+                                android:translationY="-10dp"
+                                android:elevation="8dp"/>
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Harikishan Agrawal"
+                            android:textStyle="bold"
+                            android:textSize="16sp"
+                            android:layout_marginTop="10dp"
+                            android:textColor="#000"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Director\nDIN - 08247192"
+                            android:textSize="13sp"
+                            android:gravity="center"
+                            android:textColor="#555"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+           <!-- footer code -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#000000"
+                android:padding="16dp">
+
+                <!-- LOGO -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="EDUZENT®"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold"/>
+
+                <!-- MAIN ROW -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="15dp"
+                    android:weightSum="3">
+
+                    <!-- INDUSTRIES -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Industries"
+                            android:textColor="#FFFFFF"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Retail" android:textColor="#CCCCCC"/>
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Real Estate" android:textColor="#CCCCCC"/>
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Education" android:textColor="#CCCCCC"/>
+                    </LinearLayout>
+
+                    <!-- SERVICES -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Services"
+                            android:textColor="#FFFFFF"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Web Development" android:textColor="#CCCCCC"/>
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="AI &amp; ML" android:textColor="#CCCCCC"/>
+                    </LinearLayout>
+
+                    <!-- CONTACT -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Contact Us"
+                            android:textColor="#FFFFFF"
+                            android:textStyle="bold"/>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <ImageView
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:src="@drawable/call"/>
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="01206025035"
+                                android:layout_marginStart="8dp"
+                                android:textColor="#CCCCCC"/>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <ImageView
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:src="@drawable/email"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="info@eduzent.org"
+                                android:textColor="#CCCCCC"
+                                android:layout_marginStart="8dp"/>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="top">
+                            <ImageView
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:src="@drawable/location"
+                                android:layout_marginTop="4dp"/>
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:text="Eduzent Infotech Pvt Ltd.
+                            306, Tower A,
+                            Urbtech Trade Centre,
+                            Sector 132 Noida Uttar Pradesh 201304"
+                                android:textColor="#CCCCCC"/>
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- DIVIDER -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#555555"
+                    android:layout_marginTop="15dp"/>
+
+                <!-- COPYRIGHT -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="© All rights reserved by Eduzent Infotech Pvt. Ltd. | 2026"
+                    android:textColor="#CCCCCC"
+                    android:gravity="center"
+                    android:layout_marginTop="10dp"/>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!--  CALL ICON (overlay) -->
+
+    <ImageView
+        android:id="@+id/contactBtn"
+        android:layout_width="65dp"
+        android:layout_height="65dp"
+        android:src="@drawable/ic_call"
+        android:background="@drawable/round_bg"
+        android:padding="12dp"
+        android:elevation="10dp"
+        app:layout_constraintBottom_toTopOf="@id/whatsappBtn"
+        app:layout_constraintEnd_toEndOf="@id/whatsappBtn"
+        android:clipToPadding="false"
+        android:layout_margin="10dp"/>
+
+    <!-- 🔥 WHATSAPP BUTTON -->
+    <ImageView
+        android:id="@+id/whatsappBtn"
+        android:layout_width="65dp"
+        android:layout_height="65dp"
+        android:src="@drawable/whatapp_ic"
+        android:background="@drawable/round_bg"
+        android:padding="12dp"
+        android:elevation="12dp"
+        android:clipToPadding="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="20dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

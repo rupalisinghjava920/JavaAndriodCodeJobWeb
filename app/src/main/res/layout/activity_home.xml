@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- ✅ SCROLL VIEW -->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+      >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- TOP BAR -->
+            <LinearLayout
+                android:id="@+id/topBar"
+                android:layout_marginTop="0dp"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:background="#2E2E2E"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:orientation="horizontal"
+                >
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="info@eduzent.org"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"/>
+
+                <!-- Space -->
+                <View
+                    android:layout_width="10dp"
+                    android:layout_height="wrap_content"/>
+
+                <!-- Phone -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="01206025035"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"/>
+
+                <!-- Spacer -->
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"/>
+
+                <!-- Social Icons -->
+                <ImageView
+                    android:src="@drawable/ic_facebook"
+                    app:tint="#FFFFFF"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_margin="5dp"/>
+
+                <ImageView
+                    android:src="@drawable/ic_instagram"
+                    app:tint="#FFFFFF"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_margin="5dp"/>
+
+                <ImageView
+                    android:src="@drawable/ic_twitter"
+                    app:tint="#FFFFFF"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_margin="5dp"/>
+
+                <ImageView
+                    android:src="@drawable/ic_youtube"
+                    app:tint="#FFFFFF"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_margin="5dp"/>
+
+                <ImageView
+                    android:src="@drawable/ic_linked"
+                    app:tint="#FFFFFF"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_margin="5dp"/>
+
+            </LinearLayout>
+
+            <!-- HEADER MENU -->
+            <LinearLayout
+                android:id="@+id/header"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:background="#FFFFFF"
+                >
+
+                <!-- Logo -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="EDUZENT"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:textColor="#000"/>
+
+                <!-- Spacer -->
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"/>
+
+                <!-- Menu -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Home"
+                    android:padding="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Blogs"
+                    android:padding="8dp"/>
+
+                <TextView
+                    android:id="@+id/aboutBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="About"
+                    android:padding="8dp"/>
+
+                <TextView
+                    android:id="@+id/contactsBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Contact"
+                    android:padding="8dp"/>
+
+            </LinearLayout>
+
+            <!-- BANNER -->
+            <ImageView
+                android:id="@+id/banner"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/job_banner"
+                android:layout_marginTop="10dp"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Home > Career"
+                android:padding="10dp"
+                android:textColor="#555"/>
+
+            <!-- TITLE -->
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="JOB VACANCY"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#009688"
+                android:layout_margin="16dp" />
+
+            <!-- CONTACT SECTION -->
+            <LinearLayout
+                android:id="@+id/contactSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginTop="10dp">
+
+                <!-- HEADING -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Get in touch with us"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#000"/>
+
+                <!-- DESCRIPTION -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Contact us for quick response and solutions."
+                    android:textSize="14sp"
+                    android:textColor="#555"
+                    android:layout_marginTop="5dp"/>
+
+                <!-- BOX CONTAINER -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#EAF2FB"
+                    android:padding="16dp"
+                    android:layout_marginTop="15dp">
+
+                    <!-- ADDRESS -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Address"
+                        android:textStyle="bold"
+                        android:textSize="16sp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="306, Tower A, Urbtech Trade Centre, Noida"
+                        android:textSize="13sp"
+                        android:layout_marginBottom="10dp"/>
+
+                    <!-- PHONE -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Phone"
+                        android:textStyle="bold"
+                        android:textSize="16sp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="01206025035"
+                        android:textSize="13sp"
+                        android:layout_marginBottom="10dp"/>
+
+                    <!-- EMAIL -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Email"
+                        android:textStyle="bold"
+                        android:textSize="16sp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="info@eduzent.org"
+                        android:textSize="13sp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <!-- TITLE -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Elevate your career with us"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:textColor="#000"
+                        android:layout_marginBottom="10dp"
+                        android:layout_marginTop="10dp"/>
+
+                    <!-- IMAGE TOP -->
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="220dp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/career_creative"/>
+
+                    <!-- CARD FORM -->
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        app:cardCornerRadius="12dp"
+                        app:cardElevation="6dp"
+                        android:padding="16dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <!-- FULL NAME -->
+                            <EditText
+                                android:id="@+id/etName"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:background="@drawable/edit_bg"
+                                android:padding="10dp"
+                                android:hint="Enter your name and surname"/>
+
+                            <!-- PHONE + EMAIL -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:layout_marginTop="10dp">
+
+                                <EditText
+                                    android:id="@+id/etPhone"
+                                    android:layout_width="0dp"
+                                    android:layout_height="45dp"
+                                    android:layout_weight="1"
+                                    android:background="@drawable/edit_bg"
+                                    android:padding="10dp"
+                                    android:hint="Phone"/>
+
+                                <Space
+                                    android:layout_width="10dp"
+                                    android:layout_height="wrap_content"/>
+
+                                <EditText
+                                    android:id="@+id/etEmail"
+                                    android:layout_width="0dp"
+                                    android:layout_height="45dp"
+                                    android:layout_weight="1"
+                                    android:background="@drawable/edit_bg"
+                                    android:padding="10dp"
+                                    android:hint="Email address"/>
+                            </LinearLayout>
+
+                            <!-- QUALIFICATION -->
+                            <EditText
+                                android:id="@+id/etQualification"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:background="@drawable/edit_bg"
+                                android:padding="10dp"
+                                android:hint="Highest Qualification"
+                                android:layout_marginTop="10dp"/>
+
+                            <!-- POSITION -->
+                            <EditText
+                                android:id="@+id/etPosition"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:background="@drawable/edit_bg"
+                                android:padding="10dp"
+                                android:hint="Select Position"
+                                android:layout_marginTop="10dp"/>
+
+                            <!-- ADDRESS -->
+                            <EditText
+                                android:id="@+id/etAddress"
+                                android:layout_width="match_parent"
+                                android:layout_height="100dp"
+                                android:background="@drawable/edit_bg"
+                                android:padding="10dp"
+                                android:gravity="top"
+                                android:hint="Current Address"
+                                android:layout_marginTop="10dp"/>
+
+                            <!-- UPLOAD -->
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Upload your CV"
+                                android:textStyle="bold"
+                                android:layout_marginTop="10dp"/>
+
+                            <Button
+                                android:id="@+id/btnUpload"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Choose file"/>
+
+                            <!-- SUBMIT -->
+                            <Button
+                                android:id="@+id/btnSubmit"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="SUBMIT"
+                                android:textColor="#fff"
+                                android:backgroundTint="#00A8A8"
+                                android:layout_marginTop="15dp"/>
+
+                        </LinearLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- FOOTER -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="#000000"
+                android:padding="16dp">
+
+                <!-- LOGO -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="EDUZENT®"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold"/>
+
+                <!-- MAIN ROW -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="15dp"
+                    android:weightSum="3">
+
+                    <!-- INDUSTRIES -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Industries"
+                            android:textColor="#FFFFFF"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Retail" android:textColor="#CCCCCC"/>
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Real Estate" android:textColor="#CCCCCC"/>
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Education" android:textColor="#CCCCCC"/>
+                    </LinearLayout>
+
+                    <!-- SERVICES -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Services"
+                            android:textColor="#FFFFFF"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Web Development" android:textColor="#CCCCCC"/>
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="AI &amp; ML" android:textColor="#CCCCCC"/>
+                    </LinearLayout>
+
+                    <!-- CONTACT -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Contact Us"
+                            android:textColor="#FFFFFF"
+                            android:textStyle="bold"/>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:src="@drawable/call"/>
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="01206025035"
+                            android:layout_marginStart="8dp"
+                            android:textColor="#CCCCCC"/>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <ImageView
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:src="@drawable/email"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="info@eduzent.org"
+                                android:textColor="#CCCCCC"
+                                android:layout_marginStart="8dp"/>
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="top">
+                        <ImageView
+                            android:layout_width="18dp"
+                            android:layout_height="18dp"
+                            android:src="@drawable/location"
+                            android:layout_marginTop="4dp"/>
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:text="Eduzent Infotech Pvt Ltd.
+                            306, Tower A,
+                            Urbtech Trade Centre,
+                            Sector 132 Noida Uttar Pradesh 201304"
+                            android:textColor="#CCCCCC"/>
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- DIVIDER -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#555555"
+                    android:layout_marginTop="15dp"/>
+
+                <!-- COPYRIGHT -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="© All rights reserved by Eduzent Infotech Pvt. Ltd. | 2026"
+                    android:textColor="#CCCCCC"
+                    android:gravity="center"
+                    android:layout_marginTop="10dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!--  CALL ICON (overlay) -->
+
+    <ImageView
+        android:id="@+id/contactBtn"
+        android:layout_width="65dp"
+        android:layout_height="65dp"
+        android:src="@drawable/ic_call"
+        android:background="@drawable/round_bg"
+        android:padding="12dp"
+        android:elevation="10dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintBottom_toTopOf="@id/whatsappBtn"
+        app:layout_constraintEnd_toEndOf="@id/whatsappBtn"
+        android:layout_margin="10dp"/>
+
+
+    <ImageView
+        android:id="@+id/whatsappBtn"
+        android:layout_width="65dp"
+        android:layout_height="65dp"
+        android:src="@drawable/whatapp_ic"
+        android:background="@drawable/round_bg"
+        android:padding="12dp"
+        android:elevation="12dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="20dp"/>
+
+
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
